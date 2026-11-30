@@ -4003,3 +4003,39 @@ input, select, textarea {
         gap: 20px;
     }
 }
+/* Light orange accent */
+:root {
+    --accent: #ffb877;
+}
+
+#sidebar nav a.active,
+#sidebar nav a:hover,
+#sidebar nav a:focus-visible {
+    color: var(--accent);
+}
+
+#sidebar nav a:after,
+.features .icon.major {
+    background: var(--accent);
+}
+
+h1.major:after {
+    background: linear-gradient(to right, var(--accent), transparent);
+}
+
+.button {
+    border-color: var(--accent) !important;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: var(--accent);
+    border-color: var(--accent) !important;
+    color: #181818 !important;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
